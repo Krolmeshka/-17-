@@ -1,0 +1,10 @@
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\bin\Debug\ЛинейныйПоиск.exe.config
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\bin\Debug\ЛинейныйПоиск.exe
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\bin\Debug\ЛинейныйПоиск.pdb
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\obj\Debug\ЛинейныйПоиск.csproj.AssemblyReference.cache
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\obj\Debug\ЛинейныйПоиск.Form1.resources
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\obj\Debug\ЛинейныйПоиск.Properties.Resources.resources
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\obj\Debug\ЛинейныйПоиск.csproj.GenerateResource.cache
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\obj\Debug\ЛинейныйПоиск.csproj.CoreCompileInputs.cache
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\obj\Debug\ЛинейныйПоиск.exe
+C:\Users\krolm\source\repos\ЛинейныйПоиск\ЛинейныйПоиск\obj\Debug\ЛинейныйПоиск.pdb
